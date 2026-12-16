@@ -1,0 +1,26 @@
+{
+ "game": "duel",
+ "layers": [
+  {
+   "type": "conv",
+   "out": 32,
+   "k": 3
+  },
+  {
+   "type": "relu"
+  },
+  {
+   "type": "conv",
+   "out": 32,
+   "k": 3
+  },
+  {
+   "type": "relu"
+  },
+  {
+   "type": "conv",
+   "out": 2,
+   "k": 1
+  }
+ ]
+}

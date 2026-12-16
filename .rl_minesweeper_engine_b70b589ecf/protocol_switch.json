@@ -1,0 +1,9 @@
+{
+  "games": 20000,
+  "epsilon": 0.1,
+  "alpha": "1/n",
+  "initial_value": 0.0,
+  "boards": [{"size": 4, "mines": [6, 6]}],
+  "switch_at": 10000,
+  "boards_after": [{"size": 4, "mines": [2, 2]}]
+}
